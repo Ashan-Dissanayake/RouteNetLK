@@ -4,6 +4,7 @@
 [submodule "RouteNetLKServerApllication"]
 	path = RouteNetLKServerApllication
 	url = https://github.com/Ashan-Dissanayake/NTCApplication.git
+	branch = master
 [submodule "RouteNetLkInfrastrcture"]
 	path = RouteNetLkInfrastrcture
 	url = https://github.com/Ashan-Dissanayake/RouteNetLkInfrastrcture.git
