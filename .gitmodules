@@ -3,8 +3,7 @@
 	url = https://github.com/Ashan-Dissanayake/RouteNetLKClientApplication.git
 [submodule "RouteNetLKServerApllication"]
 	path = RouteNetLKServerApllication
-	url = https://github.com/Ashan-Dissanayake/NTCApplication.git
-	branch = master
+	url = https://github.com/Ashan-Dissanayake/RouteNetLKServerApplication.git
 [submodule "RouteNetLkInfrastrcture"]
 	path = RouteNetLkInfrastrcture
 	url = https://github.com/Ashan-Dissanayake/RouteNetLkInfrastrcture.git
