@@ -4,3 +4,6 @@
 [submodule "RouteNetLKServerApllication"]
 	path = RouteNetLKServerApllication
 	url = ./RouteNetLKServerApllication
+[submodule "RouteNetLkInfrastrcture"]
+	path = RouteNetLkInfrastrcture
+	url = https://github.com/Ashan-Dissanayake/RouteNetLkInfrastrcture.git
