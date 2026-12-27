@@ -1,9 +1,9 @@
 [submodule "RouteNetLKClientApplication"]
 	path = RouteNetLKClientApplication
-	url = ./RouteNetLKClientApplication
+	url = https://github.com/Ashan-Dissanayake/RouteNetLKClientApplication.git
 [submodule "RouteNetLKServerApllication"]
 	path = RouteNetLKServerApllication
-	url = ./RouteNetLKServerApllication
+	url = https://github.com/Ashan-Dissanayake/NTCApplication.git
 [submodule "RouteNetLkInfrastrcture"]
 	path = RouteNetLkInfrastrcture
 	url = https://github.com/Ashan-Dissanayake/RouteNetLkInfrastrcture.git
